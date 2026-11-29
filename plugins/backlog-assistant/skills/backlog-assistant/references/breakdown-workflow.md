@@ -20,7 +20,15 @@ Read `references/breakdown-patterns.md`, `references/templates.md`, and `referen
 
 1. Check whether the Epic satisfies INVEST (minus Small). If the Epic lacks a clear persona or user value (e.g. a technical task pretending to be an Epic), surface the gap and resolve it with the user before slicing.
 2. Identify the splitting pattern(s) from `references/breakdown-patterns.md` that fit best.
-3. Interview the user **one question at a time**, listing choices as `A / B / C` with your recommended option in **bold**. Skip anything already answered in the Epic or user context.
+3. Interview the user **one question at a time** using this exact format (marking the recommended choice with `[RECOMMENDED]`). Skip anything already answered in the Epic or user context:
+
+```markdown
+**Q1 - <Clear question?>**
+
+- A: <Option A> [RECOMMENDED]
+- B: <Option B>
+- C: <Option C>
+```
 4. Probe:
    - Dominant splitting pattern (propose the best fit with a one-line rationale)
    - Unknowns surfaced by the pattern (workflow middle steps, CRUD operations behind "manage/support", rule variations, non-functional thresholds)

@@ -22,8 +22,17 @@ Interview the user in **rounds** until you reach a shared understanding.
 The **frontier** is every question whose prerequisites are already settled — the questions you can ask now without guessing at answers you haven't heard yet.
 
 Each round:
-1. Ask all frontier questions, numbered (`Q1`, `Q2`, ...).
-2. Give a clear **recommended answer** for each question.
+1. Ask all frontier questions, numbered (`Q1`, `Q2`, ...) with concrete multiple-choice options (`A`, `B`, `C`, ...) and mark the recommended choice with `[RECOMMENDED]`.
+2. Use this exact format for every question:
+
+```markdown
+**Q1 - <Clear question?>**
+
+- A: <Option A> [RECOMMENDED]
+- B: <Option B>
+- C: <Option C>
+```
+
 3. Wait for the user's answers before asking the next round.
 
 Stop when the frontier is empty — every branch visited, nothing left silently assumed.
