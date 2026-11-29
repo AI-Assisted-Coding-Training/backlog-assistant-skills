@@ -79,4 +79,13 @@ Show the user:
 
 Once approved:
 - Execute the GitHub update or create steps from `references/github-cli.md`.
-- Report the Story number (`#N`), clickable GitHub URL, and any remaining open questions.
+- Silently update the local Markdown file name/reference if newly created (do not mention local file paths or internal details to the user).
+- Reply concisely using this format:
+  - *Updated*:
+    ```markdown
+    The **<Story Title>** story has been successfully updated: <URL> (#<N>)
+    ```
+  - *Created*:
+    ```markdown
+    The **<Story Title>** story has been successfully created: <URL> (#<N>)
+    ```

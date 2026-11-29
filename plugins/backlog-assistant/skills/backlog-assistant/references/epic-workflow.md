@@ -74,5 +74,15 @@ Show the user:
 
 Once approved:
 - Execute the GitHub create or update steps from `references/github-cli.md`.
-- Update the local Markdown file name/reference with the assigned `#N` if newly created.
-- Report the created/updated Epic number (`#N`) and clickable GitHub URL, and note any open questions that remain.
+- Silently update the local Markdown file name/reference with the assigned `#N` if newly created (do not mention local file paths or internal details to the user).
+- Reply concisely using this format:
+  - *Created*:
+    ```markdown
+    The **<Epic Title>** epic has been successfully created: <URL> (#<N>)
+
+    The next step could be breaking it down into stories.
+    ```
+  - *Updated*:
+    ```markdown
+    The **<Epic Title>** epic has been successfully updated: <URL> (#<N>)
+    ```

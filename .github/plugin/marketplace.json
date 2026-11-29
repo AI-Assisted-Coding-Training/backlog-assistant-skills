@@ -11,7 +11,7 @@
     {
       "name": "backlog-assistant",
       "description": "Create epics, slice them into INVEST user stories, refine tickets, and sync with GitHub Issues and Projects via gh CLI.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": "./plugins/backlog-assistant",
       "keywords": [
         "backlog",
