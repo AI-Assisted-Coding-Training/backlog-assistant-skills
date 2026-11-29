@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "backlog-assistant",
+  "description": "Create epics, break them down into INVEST user stories, refine tickets, and manage them in GitHub Issues and Projects via gh CLI.",
+  "version": "1.0.0",
+  "author": {
+    "name": "AI-Assisted-Coding-Training"
+  },
+  "license": "MIT",
+  "keywords": [
+    "backlog",
+    "agile",
+    "github-issues",
+    "github-projects",
+    "user-stories",
+    "epics"
+  ]
+}

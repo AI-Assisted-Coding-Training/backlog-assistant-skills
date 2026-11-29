@@ -1,0 +1,26 @@
+{
+  "name": "backlog-assistant-skills",
+  "owner": {
+    "name": "AI-Assisted-Coding-Training"
+  },
+  "metadata": {
+    "description": "GitHub Copilot plugin marketplace for the Backlog Assistant skill (GitHub Issues & Projects).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "backlog-assistant",
+      "description": "Create epics, slice them into INVEST user stories, refine tickets, and sync with GitHub Issues and Projects via gh CLI.",
+      "version": "1.0.0",
+      "source": "./plugins/backlog-assistant",
+      "keywords": [
+        "backlog",
+        "agile",
+        "github-issues",
+        "github-projects",
+        "user-stories",
+        "epics"
+      ]
+    }
+  ]
+}
