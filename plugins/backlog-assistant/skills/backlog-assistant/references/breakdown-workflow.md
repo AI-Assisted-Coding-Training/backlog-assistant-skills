@@ -40,11 +40,16 @@ Never invent personas, thresholds, third-party choices, or deadlines.
 
 ## Step 3 — Propose the Story Breakdown
 
-Present the proposed list of **Draft Stories** in recommended creation/delivery order (most independent / prerequisite slices first). For each Story, show:
+Present the proposed **Draft Stories** as a plain **numbered list** in recommended creation/delivery order (most independent / prerequisite slices first). Each item has only:
 
-- **Title** (≤ 7–8 words, starts with an action verb, or `[Spike] ` for spikes)
-- **Value statement** (`**As the** {{PROJECT_NAME}} ... / **I want** ... / **So that** ...`)
-- **Blocked by**: which other Stories (existing `#N` or earlier proposed Stories) must complete first, if any
+- **Title** (keep it ≤ 7–8 words, never mention the word count or limit to the user; starts with an action verb, or `[Spike] ` for spikes)
+- **Blocked by**: only if blocked — appended to the title in brackets as `(Blocked by: 1, 3)`, listing the other Stories (existing `#N` or earlier list numbers) that must complete first. Numbers only, no explanation. Omit entirely if not blocked.
+
+Do **not** show value statements (As the / I want / So that) or any other detail here; the user reviews them in the saved files in Step 4.
+
+Example:
+1. Display team members on Europe map
+2. View team member picture from map pin (Blocked by: 1)
 
 Ask the user:
 - Does the granularity feel right (too coarse or too fine)?
@@ -57,16 +62,23 @@ Iterate until the user agrees with the list.
 
 ## Step 4 — Save Local Files, Approval Gate & Batch Create in GitHub
 
-1. Save each proposed Draft Story as a Markdown file inside the discovered `.backlog/` folder using the **Draft Story Template** in `references/templates.md` (value statement only + `## Dependencies` if blocked — do **not** fill in Acceptance Criteria, Technical Notes, or Testing Notes yet; those happen during Story Refinement).
-2. Present the complete list of Draft Stories (titles, value statements, dependencies) and a **plain-English explanation** of what will happen in GitHub:
-   - "I will create **X** new Story issues in `<owner/repo>`, add each to Shared Project `#<projectNumber>` (`<projectTitle>`) with IssueType **Story**, and link each as a sub-issue under Epic `#<EPIC_N>`."
+1. Save each proposed Draft Story as a Markdown file inside the discovered `.backlog/` folder using the **Draft Story Template** in `references/templates.md` (draft the value statement + `## Dependencies` if blocked — do **not** fill in Acceptance Criteria, Technical Notes, or Testing Notes yet; those happen during Story Refinement).
+2. Tell the user briefly that the draft Stories have been saved, ask them to review (and edit) the files, and ask whether you can proceed with creating them in GitHub. Do **not** list the stories, titles, value statements, file paths, or GitHub details in chat — the user sees the changed files in the VS Code UI.
 3. **Do NOT show raw `gh` CLI commands in chat.**
-4. Ask: **"If everything looks good, please type `approve` so I can create these stories in GitHub."**
 
-**Hard stop.** Wait until the user explicitly types `approve` (one batch approval covers all Draft Stories in the breakdown).
+Example message: *"The draft Stories have been saved. Please review them and let me know if I can proceed with creating them in GitHub."*
+
+**Hard stop.** Wait until the user explicitly confirms they want to proceed (one confirmation covers all Draft Stories in the breakdown). Re-read the files first so the user's edits are used.
 
 Once approved:
 - Create the Stories sequentially in dependency order using `references/github-cli.md`, substituting real `#N` numbers into any `Blocked by #<N>` lines as prerequisites are created.
 - Add each Story to the Shared Project with `IssueType = Story` and link it as a native sub-issue of the Epic.
 - Update the local Markdown filenames with their assigned `#N`.
-- Report a concise table of created Stories (`#N`, title, GitHub URL) and suggest refining them one by one next.
+- Report the created Stories **always** as a two-column Markdown table in delivery order, exactly in this format, with no extra columns, no raw URLs and no extra commentary around it. The `#N` is a link to the issue's GitHub URL, and the title has no dependency info:
+
+  | # | Title |
+  |---|-------|
+  | [#19](<issue URL>) | [Spike] Investigate joke of the day sources |
+  | [#20](<issue URL>) | Display joke of the day on board |
+
+  Then suggest refining them one by one next.

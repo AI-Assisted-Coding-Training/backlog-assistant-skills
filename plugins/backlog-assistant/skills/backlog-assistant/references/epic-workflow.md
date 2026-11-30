@@ -53,7 +53,7 @@ Never go into low-level implementation details (keep Epics business-oriented). N
 ## Step 3 — Present Summary & Draft Markdown
 
 1. Present a concise summary covering:
-   - Proposed Epic title (≤ 7–8 words)
+   - Proposed Epic title (keep it ≤ 7–8 words, but never mention the word count or limit to the user)
    - Persona, goal, and outcome
    - Key scope items, out-of-scope items, dependencies, and materials
 2. Once the user confirms the summary (or if no further changes are needed), write the full Epic Markdown file inside the discovered `.backlog/` folder following `references/templates.md`.

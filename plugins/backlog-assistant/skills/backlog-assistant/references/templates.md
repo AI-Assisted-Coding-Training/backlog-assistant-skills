@@ -8,7 +8,7 @@ Use standard GitHub Markdown for all Tickets. Replace `{{PROJECT_NAME}}` with `p
 
 ### Title
 
-- Clear, concise, professional, **7–8 words maximum** (if longer, suggest a shorter title before writing).
+- Clear, concise, professional, **7–8 words maximum** (if longer, suggest a shorter title before writing). Never state the word count or limit in messages to the user.
 - Starts with a capital letter and has at least two words.
 - **Stories** start with an action verb (e.g. `Add`, `Create`, `Update`, `Display`, `Enable`, `Investigate`, `Research`).
 - **Spikes** start with `[Spike] ` — exact casing (capital `S` only), followed by a single space (e.g. `[Spike] Investigate real-time voting options`).
@@ -24,10 +24,13 @@ Used at the top of both Epics and Stories (no section heading above it):
 
 ```markdown
 **As the** {{PROJECT_NAME}} {PERSONA}
+
 **I want** {GOAL}
+
 **So that** {OUTCOME}
 ```
 
+- Put each of the three lines in its own paragraph (blank line between them) so Markdown renders them on separate lines, never as one run-on line.
 - Always use `**As the** {{PROJECT_NAME}} {PERSONA}` — never `As a`.
 - **PERSONA**: who interacts with the system (e.g. Facilitator, Participant, Product Owner).
 - **GOAL**: what they want to do.
@@ -42,7 +45,9 @@ Include only the sections below (omit empty optional sections if genuinely not a
 
 ```markdown
 **As the** {{PROJECT_NAME}} {PERSONA}
+
 **I want** {GOAL}
+
 **So that** {OUTCOME}
 
 ## Background
@@ -69,7 +74,9 @@ When Epic Breakdown creates Stories in GitHub for the first time, include **only
 
 ```markdown
 **As the** {{PROJECT_NAME}} {PERSONA}
+
 **I want** {GOAL}
+
 **So that** {OUTCOME}
 
 ## Dependencies
@@ -84,7 +91,9 @@ When Epic Breakdown creates Stories in GitHub for the first time, include **only
 
 ```markdown
 **As the** {{PROJECT_NAME}} {PERSONA}
+
 **I want** {GOAL}
+
 **So that** {OUTCOME}
 
 ## Acceptance Criteria

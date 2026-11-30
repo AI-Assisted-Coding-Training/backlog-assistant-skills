@@ -54,7 +54,7 @@ Never invent personas, thresholds, third-party choices, deadlines, or team names
 ## Step 3 — Present Summary & Draft Markdown
 
 1. Present a concise summary covering:
-   - Story title (≤ 7–8 words, starts with an action verb, or `[Spike] ` for spikes)
+   - Story title (keep it ≤ 7–8 words, never mention the word count or limit to the user; starts with an action verb, or `[Spike] ` for spikes)
    - Persona, goal, and outcome
    - Key Acceptance Criteria
    - Technical approach (module/workflow level) and Testing strategy
