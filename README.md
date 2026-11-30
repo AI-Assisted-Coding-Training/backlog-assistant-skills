@@ -2,8 +2,6 @@
 
 A GitHub Copilot plugin marketplace containing the **Backlog Assistant** skill — a lightweight, Markdown- and `gh`-CLI-based workflow for turning requirements into a ready-for-implementation backlog in GitHub Issues and GitHub Projects.
 
-No VS Code extension, no Personal Access Token (PAT), and no Jira/ADO setup required.
-
 ## What it does
 
 - **Create & Refine Epics** — interviews you in structured rounds to capture business goals, scope, out-of-scope boundaries, materials, and dependencies.
