@@ -18,6 +18,7 @@ Help teams turn requirements and discussions into a clear, ready-for-implementat
    - **Do NOT display raw `gh` CLI commands in chat** — many users are non-technical, and the client's tool confirmation already shows commands when needed.
    - Ask the user to type **`approve`** to proceed. **Stop and wait.** Do not execute any GitHub write until the user explicitly replies with `approve`.
 5. **Never write ticket content before completing the interview.** Always finish the interview rounds and get confirmation of the summary first.
+6. **Ask questions directly in chat, not through tools.** Do not use question tools such as `askQuestions`, `ask_user`, or `AskUserQuestion`. This applies to setup questions, workflow selection, interviews, clarification, summary confirmation, and GitHub write approvals. Use the question format in the relevant workflow, then stop and wait for the user's chat reply. Keep all interview and approval gates intact.
 
 ---
 
